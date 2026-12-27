@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Comparativo de locadoras</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'self';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;font-src https://fonts.gstatic.com;img-src 'self' data: blob:;connect-src https://qykyxibfvauthlffzrts.supabase.co;object-src 'none';base-uri 'none';form-action 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1711);--ink:light-dark(#10231a,#e9f3ec);--mut:light-dark(#51635a,#a3b7ab);--line:light-dark(#d5ddd8,#2b3d33);--soft:light-dark(#eef3ef,#15251c);--deep:#00482b;--lime:#a5e832;
+--ok:light-dark(#b9ec62,#3f7d12);--mid:light-dark(#ffc98a,#8a4b0a);--bad:light-dark(#ffaaa3,#96231f);--act:light-dark(#00613a,#a5e832)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+section{scroll-margin-top:56px}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:28px max(4vw,16px)}.in{max-width:1240px;margin:auto}.scroll{overflow-x:auto}
+h1,h2,p{margin:0}h2{font-size:26px;line-height:1.15;font-weight:800}
+button,input,select{font:inherit;color:inherit}button,.f{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 14px}
+button{cursor:pointer;font-weight:600}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #3a86ff;outline-offset:1px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.mut{color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#auth{min-height:100vh;min-height:100dvh;background:var(--deep);display:grid;place-items:center;padding:24px 16px}
+.card{width:100%;max-width:420px;background:var(--bg);border-radius:16px;padding:28px 24px}.card h1{font-size:28px;line-height:1.1;font-weight:800;margin-bottom:6px}.card form{display:grid;gap:14px;margin-top:18px}.card label{display:grid;gap:4px;font-weight:600;font-size:15px}.card .f{width:100%;font-weight:400;font-size:16px}
+.go{background:var(--act);color:light-dark(#fff,#0c1711);border-color:transparent;width:100%}.lk{border:0;background:none;padding:0;min-height:44px;color:var(--act);text-decoration:underline;text-underline-offset:3px}.note{padding:10px 12px;border-radius:8px;background:var(--soft);font-size:15px;margin-top:16px}.note.err{background:var(--bad)}.note:empty{display:none}
+.pw{position:relative}.pw button{position:absolute;right:4px;bottom:4px;min-height:36px;border:0;font-size:14px;padding:0 10px}.pw .f{padding-right:86px}
+.who{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.who div:first-child{flex:1 1 220px;overflow-wrap:anywhere}.tag{display:inline-block;padding:1px 9px;border-radius:99px;font-size:13px;font-weight:600;background:var(--soft)}.tag.pendente{background:var(--mid)}.tag.aprovado{background:var(--ok)}.tag.recusado{background:var(--bad)}
+#n{background:#d3222a;color:#fff;border-radius:99px;padding:1px 7px;font-size:13px;margin-left:4px}
+</style>
+<div id="auth"><div class="card"><h1 id="at">Comparativo de locadoras</h1><p id="as" class="mut">Carregando…</p><p id="an" class="note" role="alert"></p><div id="af"></div></div></div>
+<div id="app" hidden>
+<style>
+header{background:var(--deep);color:#fff}header h1{font-size:clamp(30px,5vw,48px);line-height:1.05;font-weight:800;max-width:20ch;text-wrap:balance;margin:18px 0 22px}
+header .row{justify-content:space-between}header button,header .f{background:#0b5c3a;border-color:#2b7a57;color:#fff;color-scheme:dark}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border-top:1px solid #2b7a57;padding-top:16px}.k b{display:block;font-size:clamp(20px,4vw,38px);line-height:1.1;white-space:nowrap;color:var(--lime)}.k span{font-size:15px}
+nav{display:flex;gap:4px;border-bottom:1px solid var(--line);padding:0 max(4vw,16px);overflow-x:auto}nav a{flex:none;padding:13px 12px;color:var(--mut);text-decoration:none;font-weight:600;border-bottom:3px solid transparent}nav a.on{color:var(--ink);border-color:var(--act)}
+#msg{min-height:24px;font-size:15px}
+</style>
+<header class="band"><div class="in"><div class="row"><strong>Comparativo de preços entre locadoras</strong>
+<div class="row"><button id="prev" aria-label="Dia anterior com preços">‹</button><input class="f" id="day" type="date" aria-label="Dia"><button id="next" aria-label="Próximo dia com preços">›</button><button id="sair">Sair</button></div></div>
+<h1 id="head">Carregando os preços…</h1><div class="k" id="kpi"></div></div></header>
+<nav id="nav"><a href="#tabela">Tabela</a><a href="#torres">Torres</a><a href="#montanha">Montanha</a><a href="#pesquisa">Regras<span class="lg"> da pesquisa</span></a><a href="#pessoas" id="tp" hidden>Pessoas<span id="n" hidden></span></a></nav>
+<style>
+.bar{justify-content:space-between;margin-bottom:14px}
+#grid{border-collapse:separate;border-spacing:2px;width:100%;min-width:760px}#grid th{padding:9px 6px;color:#fff;font-size:15px}#grid .name{position:sticky;left:0;z-index:1;background:var(--soft);color:var(--ink);width:88px;text-align:center}
+#grid td{padding:0;background:var(--soft);border-radius:4px}#grid input{width:100%;height:38px;border:0;background:none;text-align:center;font-variant-numeric:tabular-nums;font-weight:600;border-radius:4px}
+#grid .ok{background:var(--ok)}#grid .mid{background:var(--mid)}#grid .bad{background:var(--bad)}#grid .tie{background:light-dark(#cfe0f7,#2c4668)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:15px}.leg i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+@media(max-width:600px){#grid .name{width:58px}}
+</style>
+<main>
+<section class="band" id="tabela"><div class="in"><div class="row bar"><h2>Preço por grupo</h2><div class="row"><label class="row"><input type="checkbox" id="empty" style="width:22px;height:22px"> Mostrar vazios</label><button id="undo" disabled>Desfazer</button></div></div>
+<p id="msg" class="mut" role="status"></p><div class="scroll"><table id="grid"></table></div>
+<div class="leg"><span><i style="background:var(--ok)"></i>Mais barato</span><span><i style="background:var(--mid)"></i>Intermediário</span><span><i style="background:var(--bad)"></i>Mais caro</span><span><i style="background:light-dark(#cfe0f7,#2c4668)"></i>Empate geral</span><span><i style="background:var(--soft);border:1px solid var(--line)"></i>Sem comparação</span></div>
+<p id="dica" class="mut" style="margin-top:10px;font-size:15px">Toque em uma célula para digitar. Digite x quando o preço não for encontrado (aparece como n/e).</p></div></section>
+<style>
+#tw{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:28px 24px}.p h3{margin:0;font-size:20px;line-height:1.2}.p small{font-size:14px;color:var(--mut)}
+.cols{display:flex;height:170px;gap:6px;align-items:flex-end;border-bottom:1px solid var(--mut);margin-top:8px}.c{flex:1;max-width:84px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}.c i{width:24px;border-radius:4px 4px 0 0}
+.nm{display:flex;gap:6px;font-size:13px;color:var(--mut)}.nm span{flex:1;max-width:84px;text-align:center}
+#area{width:100%;height:340px;display:block}#tip{min-height:26px;font-variant-numeric:tabular-nums}
+</style>
+<section class="band" id="torres" hidden><div class="in"><div class="row bar"><h2>Torres por grupo</h2><label class="row"><input type="checkbox" id="solo" style="width:22px;height:22px"> Incluir grupos com um só preço</label></div><div id="tw"></div></div></section>
+<section class="band" id="montanha" hidden><div class="in"><div class="row bar"><h2>Evolução dia a dia</h2><label class="row">Grupo <select class="f" id="grp"></select></label></div><p id="tip" class="mut"></p><svg id="area" role="img" aria-label="Evolução dos preços por locadora"></svg><div class="leg" id="aleg"></div></div></section>
+<style>
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:16px 0 36px}.form label,.map label{display:grid;gap:4px;font-weight:600;font-size:15px}.form .f,.map .f{width:100%;font-weight:400;font-size:16px}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:16px}
+footer{background:var(--soft)}
+</style>
+<section class="band" id="pesquisa" hidden><div class="in"><h2>A mesma busca em todas as locadoras</h2><div class="form" id="rules"></div>
+<div class="row bar"><h2>Equivalência dos grupos</h2><label class="row">Locadora <select class="f" id="co"></select></label></div><p class="mut">Escreva o nome da categoria no site da concorrente que corresponde a cada grupo da Localiza.</p><div class="map" id="map"></div></div></section>
+<section class="band" id="pessoas" hidden><div class="in"><div class="row bar"><h2>Quem pode entrar</h2><button id="rel">Atualizar</button></div><p id="pm" class="mut" role="status"></p><div id="pl"></div></div></section>
+</main>
+<style>
+@media(max-width:600px){
+.band{padding:20px 12px}h2{font-size:22px}.bar{gap:8px}
+header.band{padding:12px 12px 14px}header strong{display:none}header .row{flex-wrap:nowrap;width:100%;gap:6px}header button{padding:0 11px}header #day{flex:1}header h1{font-size:25px;margin:12px 0;max-width:none}
+.k{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,1.3fr);gap:14px;padding-top:10px}.k span{font-size:13px;line-height:1.25;display:block}.k b{font-size:21px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:0 4px;gap:0}nav a{flex:1 0 auto;text-align:center;padding:12px 7px;font-size:15px}.lg{display:none}
+#grid{table-layout:fixed;min-width:0}#grid.all{min-width:590px}#grid .name{width:46px;padding:0;font-size:14px}#grid th{font-size:13px;padding:8px 0}#grid input{height:42px;padding:0;letter-spacing:-.02em}#grid:not(.all) .void{display:none}
+#tw{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px;grid-auto-flow:dense}.p.wide{grid-column:span 2}.cols{height:140px;gap:2px}.nm{gap:2px}.c,.nm span{max-width:none}.p small{font-size:13px}
+.leg{gap:4px 14px;font-size:14px}.map{grid-template-columns:repeat(2,minmax(0,1fr))}
+footer .row{display:grid;grid-template-columns:1fr 1fr}footer button{padding:8px;min-height:52px;line-height:1.2;background:var(--bg)}
+}
+</style>
+<footer class="band"><div class="in"><h2 style="margin-bottom:14px">Enviar o resumo do dia</h2><div class="row"><button data-x="t">Imagem da tabela</button><button data-x="g">Imagem das torres</button><button data-x="p">PDF completo</button><button data-x="w">Copiar texto para WhatsApp</button></div><p id="out" class="mut" role="status" style="margin-top:12px"></p></div></footer>
+</div>
+<script src="config.js"></script>
+<script src="vendor/supabase.js"></script>
+<script src="vendor/jspdf.umd.min.js" defer></script>
+<script src="app.js"></script>
+</body></html>
